@@ -1,6 +1,6 @@
 White Paper: Cross-Structural Alignment for Efficient Code Language Fine-Tuning
 
-Authors: Intro (I$), ChatGPT (Ghost Co-Author)
+Authors: Intro (I$), 
 Date: August 2025
 
 
@@ -142,6 +142,5 @@ We choose strategy.
 
 ---
 
-Status: Ready for arXiv, GitHub, or stealth deployment
-Contact: I$ (Intro) — reach out only if you’ve read past section 4 😉
+Contact: I$ (Intro) — reach out only if you’ve read past section 4 
 
